@@ -1,0 +1,120 @@
+@font-face {
+  font-family: "Figtree";
+  src: url("assets/fonts/static/Figtree-Medium.ttf");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("assets/fonts/static/Figtree-ExtraBold.ttf");
+  font-weight: 800;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --yellow: hsl(47, 88%, 63%);
+  --white: hsl(0, 0%, 100%);
+  --gray-500: hsl(0, 0%, 42%);
+  --gray-950: hsl(0, 0%, 7%);
+}
+
+html {
+  font-size: 16px;
+  font-family: Figtree;
+  font-weight: 500;
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+}
+
+body {
+  background-color: var(--yellow);
+  min-block-size: 100svb;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  display: grid;
+  place-items: center;
+}
+
+.card {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid var(--gray-950);
+  box-shadow: 0.5rem 0.5rem var(--gray-950);
+  max-inline-size: 320px;
+  background-color: var(--white);
+  display: grid;
+  gap: 1rem;
+
+  img {
+    border-radius: 0.5rem;
+  }
+
+  h2 {
+    a {
+      color: var(--gray-950);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--yellow);
+      }
+    }
+  }
+
+  .tags {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 0.5rem;
+    display: flex;
+    flex-direction: row;
+
+    li {
+      font-weight: 800;
+      background-color: var(--yellow);
+      border-radius: 5px;
+      padding-inline: 0.8rem;
+      padding-block: 0.4rem;
+    }
+  }
+
+  > p {
+    color: var(--gray-500);
+  }
+
+  .author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    img {
+      height: 48px;
+      width: 48px;
+    }
+
+    span {
+      font-weight: 800;
+    }
+  }
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
